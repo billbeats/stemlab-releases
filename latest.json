@@ -1,0 +1,10 @@
+{
+ "code": {
+  "min_shell": "2.0",
+  "notes": "First version with automatic updates.",
+  "sha256": "f0eeafec6ffcb06435729e268650cb6069111be171acb83fa3ebec63b967d7fc",
+  "url": "code-2.0.zip",
+  "version": "2.0"
+ },
+ "name": "StemLab"
+}
