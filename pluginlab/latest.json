@@ -1,1 +1,1 @@
-{"build": 3, "name": "PluginLab", "notes": "Clearer screen names (Home, Plugins, Compare, Licenses, Parked); updates install by themselves once the window is closed", "sha256": "7822eea3c1b048d121af126e64c7de7b1a10ac96805bbf852cc5e7731107afb1", "size": 2709530, "version": "0.2.1", "zip": "PluginLab-0.2.1.zip"}
+{"build": 4, "name": "PluginLab", "notes": "New app icon", "sha256": "8a8bf14937403fb25db530ccb6c6325e380033263f39acac94606163a8104ec6", "size": 3394260, "version": "0.2.2", "zip": "PluginLab-0.2.2.zip"}
