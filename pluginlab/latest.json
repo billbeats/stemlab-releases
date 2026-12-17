@@ -1,1 +1,1 @@
-{"build": 5, "name": "PluginLab", "notes": "Much lighter: launches and checks use about a tenth of the CPU and memory", "sha256": "affa2062f26aef7814d2e8b0659dd6de7666c4ef7788f791823a73de9d038dd7", "size": 3404500, "version": "0.2.3", "zip": "PluginLab-0.2.3.zip"}
+{"build": 6, "name": "PluginLab", "notes": "The new app icon now shows after an update", "sha256": "cc74758e3076a1d83d401236322c3aa027fb3e09a8143af331eaadfbcd2ac108", "size": 3409487, "version": "0.2.4", "zip": "PluginLab-0.2.4.zip"}
